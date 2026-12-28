@@ -99,7 +99,7 @@ struct YourApp: App {
 
 ## Used by
 
-- [Sydia](https://github.com/stev3fvcks/Sydia) — the SwiftUI package manager for modern iOS (brand accent: indigo → violet). Site: <https://sydia.dev>, official repository: <https://repo.sydia.dev/main/>.
+- [Sydia](https://github.com/stev3fvcks/Sydia) — the SwiftUI package manager for modern iOS (brand accent: indigo → violet). Site: <https://sydia.dev>, official repository: <https://repo.sydia.dev/>.
 - [fvcki0S](https://github.com/stev3fvcks/fvcki0S) — chained jailbreak app for a lab device (monochrome theme).
 
 ## Development
