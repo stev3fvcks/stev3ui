@@ -97,6 +97,11 @@ struct YourApp: App {
 | `Stev3ConsolePanel` | Auto-scrolling monospaced log well |
 | `Haptic.tap() / .pass() / .fail()` | UIKit haptics (no-ops off iOS) |
 
+## Used by
+
+- [Sydia](https://github.com/stev3fvcks/Sydia) — the SwiftUI package manager for modern iOS (brand accent: indigo → violet). Site: <https://sydia.dev>, official repository: <https://repo.sydia.dev/main/>.
+- [fvcki0S](https://github.com/stev3fvcks/fvcki0S) — chained jailbreak app for a lab device (monochrome theme).
+
 ## Development
 
 ```sh
